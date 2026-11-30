@@ -89,7 +89,7 @@ z0:
     haproxy_image: registry.redhat.io/rhceph/rhceph-haproxy-rhel10:3.0.5-4
     keepalived_image: registry.redhat.io/rhceph/keepalived-rhel10:2.2.8-6
     oauth2_proxy_image: registry.redhat.io/rhceph/oauth2-proxy-rhel10:v7.14.0-4
-UBI-9:
+ubi9:
   version: 20.2.2-375
   repositories:
     default:
