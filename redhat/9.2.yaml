@@ -2,10 +2,10 @@ nightly:
   version: 20.2.2-382
   repositories:
     default:
-      rhel-10: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-10/composes/auto/ceph-9.2-rhel-10/RHCEPH-9.2-RHEL-10-20261030.ci.1
+      rhel-10: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-10/composes/auto/ceph-9.2-rhel-10/RHCEPH-9.2-RHEL-10-20261130.ci.1
       rhel-9: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-9/composes/auto/ceph-9.2-rhel-9/RHCEPH-9.2-RHEL-9-20261130.ci.1
     eu-de:
-      rhel-10: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/9/rhel10/20.2.2-367/
+      rhel-10: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/9/rhel10/20.2.2-382/
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/9/rhel9/20.2.2-382/
   images:
     ceph-base: quay.io/rhceph-ci/rhceph@sha256:c1d4248a51e0d5bf7e244908cdac67a4f868243ee8c8f70f4f551a885a914d7a
