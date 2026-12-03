@@ -94,5 +94,7 @@ nightly:
   repositories:
     default:
       rhel-8: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-8/composes/auto/ceph-6.1-rhel-8/RHCEPH-6.1-RHEL-8-20261203.ci.1
+      rhel-9: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-9/composes/auto/ceph-6.1-rhel-9/RHCEPH-6.1-RHEL-9-20261203.ci.2
     eu-de:
       rhel-8: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/rhel8/17.2.6-285/
+      rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/rhel9/17.2.6-285/
