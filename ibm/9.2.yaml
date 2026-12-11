@@ -2,28 +2,28 @@ nightly:
   version: 20.2.2-386
   repositories:
     default:
-      rhel-10: https://public.dhe.ibm.com/ibmdl/export/pub/storage/ceph/testing/IBM-CEPH-9.9.2-202612100922.ci.0/IBM-CEPH-9.9.2-202612100922.ci.0-rhel10.repo
-      rhel-9: https://public.dhe.ibm.com/ibmdl/export/pub/storage/ceph/testing/IBM-CEPH-9.9.2-202612100922.ci.0/IBM-CEPH-9.9.2-202612100922.ci.0-rhel9.repo
+      rhel-10: https://ceph-test-builds.s3.us-south.cloud-object-storage.appdomain.cloud/IBM-CEPH-9.9.2-202612100922.ci.0/IBM-CEPH-9.9.2-202612100922.ci.0-rhel10.repo
+      rhel-9: https://ceph-test-builds.s3.us-south.cloud-object-storage.appdomain.cloud/IBM-CEPH-9.9.2-202612100922.ci.0/IBM-CEPH-9.9.2-202612100922.ci.0-rhel9.repo
     eu-de:
       rhel-10: http://repo.qe.ceph.lab/repos/ceph/testing/ibm/9/rhel10/20.2.2-386/
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/ibm/9/rhel9/20.2.2-386/
   images:
     alloy_image: preprod.icr.io/cp/ibm-ceph/alloy-rhel10:v9.9.2-26729
     crimson_image: preprod.icr.io/cp/ibm-ceph/ceph-9-crimson-rhel10:v9.9.2-30780
-    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-9-rhel10:v9.9.2-30777
+    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-9-rhel10:v9.9.2-31109
     grafana_image: preprod.icr.io/cp/ibm-ceph/grafana-rhel10:v9.9.2-26751
     haproxy_image: preprod.icr.io/cp/ibm-ceph/haproxy-rhel10:v9.9.2-26730
     keepalived_image: preprod.icr.io/cp/ibm-ceph/keepalived-rhel10:v9.9.2-26726
     loki_image: preprod.icr.io/cp/ibm-ceph/logging-loki-rhel8:v3.1.0-15
     nginx_image: preprod.icr.io/cp/ibm-ceph/nginx-126-rhel10:10.3-1796645706
-    nvmeof_cli_image: preprod.icr.io/cp/ibm-ceph/nvmeof-cli-rhel10:v9.9.2-30784
-    nvmeof_image: preprod.icr.io/cp/ibm-ceph/nvmeof-rhel10:v9.9.2-30792
+    nvmeof_cli_image: preprod.icr.io/cp/ibm-ceph/nvmeof-cli-rhel10:v9.9.2-31112
+    nvmeof_image: preprod.icr.io/cp/ibm-ceph/nvmeof-rhel10:v9.9.2-31107
     oauth2_proxy_image: preprod.icr.io/cp/ibm-ceph/oauth2-proxy-rhel10:v9.9.2-26725
     alertmanager_image: preprod.icr.io/cp/ibm-ceph/prometheus-alertmanager:golang-github-prometheus-alertmanager-container-v4.15.0-202611050956.p2.g9f4d4f4.assembly.stream.el8
     node_exporter_image: preprod.icr.io/cp/ibm-ceph/prometheus-node-exporter:golang-github-prometheus-node_exporter-container-v4.15.0-202611041832.p2.g8003e3d.assembly.stream.el8
     prometheus_image: preprod.icr.io/cp/ibm-ceph/prometheus:golang-github-prometheus-prometheus-container-v4.15.0-202611041832.p2.g2eab5cd.assembly.stream.el8
-    samba_metrics_image: preprod.icr.io/cp/ibm-ceph/samba-metrics-rhel10:v9.9.2-30782
-    samba_image: preprod.icr.io/cp/ibm-ceph/samba-server-rhel10:v9.9.2-30779
+    samba_metrics_image: preprod.icr.io/cp/ibm-ceph/samba-metrics-rhel10:v9.9.2-31114
+    samba_image: preprod.icr.io/cp/ibm-ceph/samba-server-rhel10:v9.9.2-31106
     snmp_gateway_image: preprod.icr.io/cp/ibm-ceph/snmp-notifier-rhel10:v9.9.2-26727
     promtail_image: preprod.icr.io/cp/ibm-ceph/promtail-rhel9:v8.1-25656
 stable:
