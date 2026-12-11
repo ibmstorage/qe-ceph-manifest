@@ -6,12 +6,12 @@ nightly:
     eu-de:
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/8/rhel9/19.2.1-447/
   images:
-    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:0d097073cb8b028d5263a4108b123ca4d8859aa5126ed3155f9de2db155258a3
+    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:8de068ce47b9c76b7f2717991f216dfecdec27a4a55abbfae20b2f2e81c70f3d
     grafana_image: quay.io/rhceph-ci/grafana@sha256:ef637eeb68db975bff3539afe09dd83200be76fb7490c13ee0c9d4bea5de97ad
     haproxy_image: quay.io/rhceph-ci/haproxy@sha256:71722f22cb276057abff3feb629626339d41a5db88b7540a9dd356c3dc1ccbf1
     keepalived_image: quay.io/rhceph-ci/keepalived@sha256:d8a47f774895efe0059d73e5a56fa398e9ad2846e33a43149421dbf1dab25d9e
     promtail_image: quay.io/rhceph-ci/promtail@sha256:6cee35f191a0a724ce29068d02f36c936105f637c11091ee88ca41503a61eb2c
-    ceph-base: quay.io/rhceph-ci/rhceph@sha256:79c0a55aff338be4196827c5d050384c0302e80ce44c84eb926b6cd7128bbc94
+    ceph-base: quay.io/rhceph-ci/rhceph@sha256:e1d836bd8fb880c39c846e0a748ef9e638d96b14bc2669401ddd127f147241a3
     oauth2_proxy_image: quay.io/rhceph-ci/oauth2-proxy@sha256:43ff9e567d90886c7450395729232332fe44e94e61af8a23b5d7873c5acb3bfa
 stable:
   version: 19.2.1-429
