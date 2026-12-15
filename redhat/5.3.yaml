@@ -1,5 +1,5 @@
 nightly:
-  version: 16.2.10-275
+  version: 16.2.10-284
   repositories:
     default:
       rhel-9: http://download-01.beak-001.prod.iad2.dc.redhat.com/rhel-9/composes/auto/ceph-5.3-rhel-9/RHCEPH-5.3-RHEL-9-20250206.ci.1
@@ -8,11 +8,11 @@ nightly:
       rhel-8: http://repo.qe.ceph.lab/repos/ceph/released/redhat/5/rhel8/
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/released/redhat/5/rhel9/
   images:
-    keepalived_image: quay.io/rhceph-ci/keepalived@sha256:c3b95bf935775217581f671e8ce13e625b158db708339519993409c065535cb0
-    ceph-base: quay.io/rhceph-ci/rhceph@sha256:631e1db375a75fb674e98667ca6d85c7a88947bbf0008e333074dcb21d7697bf
-    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:891d0789bd86985e3222f21912c9332dc54e38d69616af94650b9584a50d3987
-    grafana_image: quay.io/rhceph-ci/grafana@sha256:902a3f4c73a6b59616d55629fcbe5d31ca45428c707b4422a497e70f0f2c6667
-    haproxy_image: quay.io/rhceph-ci/haproxy@sha256:ea805798c955737c8395aa6e67ad1fb5f5cf0627511f46b906f573c0169ab3db
+    keepalived_image: quay.io/rhceph-ci/keepalived@sha256:c202155738910f4a6d28a849df3eed30fc6d5987b0166be656216ed7ff93b17b 
+    ceph-base: quay.io/rhceph-ci/rhceph@sha256:fa378a987b843cb219bd27b06e43802e0ddea07be90b55551908e2a78a0ec4bb 
+    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:333780d925b9cbc5140a7c3b7a5cae3ed3d777b9708669b588032f78c32a8383 
+    grafana_image: quay.io/rhceph-ci/grafana@sha256:1648669febe7218b76aeda80bff849d766fff4b3dfaf5be607c0dbcd7cda0723 
+    haproxy_image: quay.io/rhceph-ci/haproxy@sha256:a4b2261d079bc52189b7bf7d20cefea197d5118bf816e7ac2cdf532977d0f5ef 
 stable:
   version: 16.2.10-275
   repositories:
