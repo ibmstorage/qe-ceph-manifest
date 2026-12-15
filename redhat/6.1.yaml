@@ -11,12 +11,12 @@ rc:
     rhel-9: rhceph-6-tools-for-rhel-9-x86_64-rpms
     rhel-8: rhceph-6-tools-for-rhel-8-x86_64-rpms
   images:
-    ceph-base: quay.io/rhceph-ci/rhceph@sha256:0a5da26a6f0ae2f90f965fd6d6c3df7f2f07d9145fcbd98f8d6a2fe404afd92d 
-    grafana_image: quay.io/rhceph-ci/grafana@sha256:540d2e10e8f9b704cf963c1f2cc17bd47ad1bcf0ba1821d11556e799b72d828b 
-    haproxy_image: quay.io/rhceph-ci/haproxy@sha256:1ffc3110ea74fb3c0fdbbec0f1f5c3cb78e7e946773d29487da3153420651f73 
-    keepalived_image: quay.io/rhceph-ci/keepalived@sha256:31202c99c35ee89f9ffc36c18ca6676a97397512d46f70e9d2885b203675cdf4 
-    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:bff936f821613efe99df9e233f895a5a291a4abe274485c40e53b2ba5b372496 
-    promtail_image: quay.io/rhceph-ci/promtail@sha256:07dc6b7f5af74a53d7c85ab0e2d88fe46bf20ff74058b9e61819f3aa594c7e0e 
+    ceph-base: quay.io/rhceph-ci/rhceph@sha256:0a5da26a6f0ae2f90f965fd6d6c3df7f2f07d9145fcbd98f8d6a2fe404afd92d
+    grafana_image: quay.io/rhceph-ci/grafana@sha256:540d2e10e8f9b704cf963c1f2cc17bd47ad1bcf0ba1821d11556e799b72d828b
+    haproxy_image: quay.io/rhceph-ci/haproxy@sha256:1ffc3110ea74fb3c0fdbbec0f1f5c3cb78e7e946773d29487da3153420651f73
+    keepalived_image: quay.io/rhceph-ci/keepalived@sha256:31202c99c35ee89f9ffc36c18ca6676a97397512d46f70e9d2885b203675cdf4
+    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:bff936f821613efe99df9e233f895a5a291a4abe274485c40e53b2ba5b372496
+    promtail_image: quay.io/rhceph-ci/promtail@sha256:07dc6b7f5af74a53d7c85ab0e2d88fe46bf20ff74058b9e61819f3aa594c7e0e
 released:
   version: 17.2.6-277
   repositories:
