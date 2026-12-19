@@ -6,22 +6,22 @@ nightly:
     eu-de:
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/ibm/8/rhel9/19.2.1-449/
   images:
-    crimson_image: preprod.icr.io/cp/ibm-ceph/ceph-8-crimson-rhel9:v8.1-31530
-    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-8-rhel9:v8.1-31532
+    crimson_image: preprod.icr.io/cp/ibm-ceph/ceph-8-crimson-rhel9:v8.1-32029
+    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-8-rhel9:v8.1-32028
     grafana_image: preprod.icr.io/cp/ibm-ceph/grafana-rhel9:v8.1-27071
     haproxy_image: preprod.icr.io/cp/ibm-ceph/haproxy-rhel9:v8.1-27061
     keepalived_image: preprod.icr.io/cp/ibm-ceph/keepalived-rhel9:v8.1-27068
     loki_image: preprod.icr.io/cp/ibm-ceph/logging-loki-rhel8:v3.1.0-15
     nginx_image: preprod.icr.io/cp/ibm-ceph/nginx-124-rhel9:1-25.1726696143
-    nvmeof_cli_image: preprod.icr.io/cp/ibm-ceph/nvmeof-cli-rhel9:v8.1-31540
-    nvmeof_image: preprod.icr.io/cp/ibm-ceph/nvmeof-rhel9:v8.1-31533
+    nvmeof_cli_image: preprod.icr.io/cp/ibm-ceph/nvmeof-cli-rhel9:v8.1-32032
+    nvmeof_image: preprod.icr.io/cp/ibm-ceph/nvmeof-rhel9:v8.1-32030
     oauth2_proxy_image: preprod.icr.io/cp/ibm-ceph/oauth2-proxy-rhel9:v8.1-27066
     alertmanager_image: preprod.icr.io/cp/ibm-ceph/prometheus-alertmanager:golang-github-prometheus-alertmanager-container-v4.15.0-202612010945.p2.gc4ba8d6.assembly.stream.el8
     node_exporter_image: preprod.icr.io/cp/ibm-ceph/prometheus-node-exporter:golang-github-prometheus-node_exporter-container-v4.15.0-202612010945.p2.g8003e3d.assembly.stream.el8
     prometheus_image: preprod.icr.io/cp/ibm-ceph/prometheus:golang-github-prometheus-prometheus-container-v4.15.0-202612010945.p2.g2eab5cd.assembly.stream.el8
     promtail_image: preprod.icr.io/cp/ibm-ceph/promtail-rhel9:v8.1-27069
-    samba_metrics_image: preprod.icr.io/cp/ibm-ceph/samba-metrics-rhel9:v8.1-31536
-    samba_image: preprod.icr.io/cp/ibm-ceph/samba-server-rhel9:v8.1-31531
+    samba_metrics_image: preprod.icr.io/cp/ibm-ceph/samba-metrics-rhel9:v8.1-32033
+    samba_image: preprod.icr.io/cp/ibm-ceph/samba-server-rhel9:v8.1-32031
     snmp_gateway_image: preprod.icr.io/cp/ibm-ceph/snmp-notifier-rhel9:v8.1-27064
 stable:
   version: 19.2.1-448
