@@ -10,8 +10,8 @@ nightly:
   images:
     ceph-base: quay.io/rhceph-ci/rhceph@sha256:8929c15a8ed071328a1027b8ca228a26af3897b46f753bdf039772e39475292a
     snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:eea301e5be7ea1d0db9243edd1bc31419eb95dfa970ce1fc5d4f5401c883ec9d
-    alloy_image: quay.io/rhceph-ci/alloy@sha256:d52c7082be22a2aa94a13259b966b6724a7c2e736ea2e84b1c9a03a764f422b3
-    grafana_image: quay.io/rhceph-ci/grafana@sha256:d7feb3567e8a87c10a987e328bb5cc7145bc863317768f130234322e9b87dca6
+    alloy_image: quay.io/rhceph-ci/alloy@sha256:a4954e6f3a2a2c3c5d3379013cf12d11eaae51d718effb29e7a4c8d621aa838d
+    grafana_image: quay.io/rhceph-ci/grafana@sha256:fee195ec2da2bc7ddb31ef2b77b2b259ff4be13a33df6e165275467f7bf7f90f
     haproxy_image: quay.io/rhceph-ci/haproxy@sha256:99cf73a2a18922ed6fe527677b72b377f69b5668a0ed0dd51e4bacc380e0d301
     keepalived_image: quay.io/rhceph-ci/keepalived@sha256:bc8b92b143e60f4a449fc06bda310971f4930e66b94691ca7c1cf121d1f7c595
     oauth2_proxy_image: quay.io/rhceph-ci/oauth2-proxy@sha256:76c00818d079afa431f53ac47eebd8de70db03d2565b8565b3fc55d6a0b44e35
