@@ -14,7 +14,7 @@ nightly:
     grafana_image: quay.io/rhceph-ci/grafana@sha256:d7feb3567e8a87c10a987e328bb5cc7145bc863317768f130234322e9b87dca6
     haproxy_image: quay.io/rhceph-ci/haproxy@sha256:99cf73a2a18922ed6fe527677b72b377f69b5668a0ed0dd51e4bacc380e0d301
     keepalived_image: quay.io/rhceph-ci/keepalived@sha256:f1bc8ad50a1e3f60d0389432b0487cc5af1a6226b9ece949c3bf011d097b4d94
-    oauth2_proxy_image: quay.io/rhceph-ci/oauth2-proxy@sha256:af8ad412ca1bef04219402635afb70604690b854b8b6366952a147af14674e14
+    oauth2_proxy_image: quay.io/rhceph-ci/oauth2-proxy@sha256:76c00818d079afa431f53ac47eebd8de70db03d2565b8565b3fc55d6a0b44e35
 stable:
   version: 20.2.2-392
   repositories:
