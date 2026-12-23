@@ -1,4 +1,3 @@
----
 rc:
   version: 16.2.10-275
   repositories:
@@ -63,7 +62,7 @@ nightly:
       rhel-8: https://public.dhe.ibm.com/ibmdl/export/pub/storage/ceph/testing/IBM-CEPH-5.3-202612231613.ci.0/IBM-CEPH-5.3-202612231613.ci.0-rhel8.repo
       rhel-9: https://public.dhe.ibm.com/ibmdl/export/pub/storage/ceph/testing/IBM-CEPH-5.3-202612231613.ci.0/IBM-CEPH-5.3-202612231613.ci.0-rhel9.repo
   images:
-    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-5-rhel8:v5.3-31387
+    ceph-base: preprod.icr.io/cp/ibm-ceph/ceph-5-rhel8:v5.3-32477
     prometheus_image: preprod.icr.io/cp/ibm-ceph/prometheus:golang-github-prometheus-prometheus-container-v4.15.0-202610130332.p2.gea362b0.assembly.stream.el8
     node_exporter_image: preprod.icr.io/cp/ibm-ceph/prometheus-node-exporter:golang-github-prometheus-node_exporter-container-v4.15.0-202610130332.p2.g8003e3d.assembly.stream.el8
     grafana_image: preprod.icr.io/cp/ibm-ceph/ceph-5-dashboard-rhel8:v5.3-29518
