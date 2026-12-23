@@ -9,7 +9,7 @@ nightly:
       rhel-9: http://repo.qe.ceph.lab/repos/ceph/testing/redhat/9/rhel9/20.2.2-395/
   images:
     ceph-base: quay.io/rhceph-ci/rhceph@sha256:5421ce7abd4124bb0f67527e08fb0e0848fa4cd59546e2ff9f704051047dc2eb
-    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:5f83497df6a536f8f090f8ec089c270b32bc44802760150870f84671bc14d2d2
+    snmp_gateway_image: quay.io/rhceph-ci/snmp-notifier@sha256:eea301e5be7ea1d0db9243edd1bc31419eb95dfa970ce1fc5d4f5401c883ec9d
     alloy_image: quay.io/rhceph-ci/alloy@sha256:a4954e6f3a2a2c3c5d3379013cf12d11eaae51d718effb29e7a4c8d621aa838d
     grafana_image: quay.io/rhceph-ci/grafana@sha256:fee195ec2da2bc7ddb31ef2b77b2b259ff4be13a33df6e165275467f7bf7f90f
     haproxy_image: quay.io/rhceph-ci/haproxy@sha256:be1ac69025b11b31d1afcf6594baf260fabcc069dc4dc9248daef7e1609fdd6e
